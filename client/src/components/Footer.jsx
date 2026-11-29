@@ -25,7 +25,7 @@ function Footer({ onGetStarted, onCloseForm }) {
           <ul>
             <li>
               <a
-                href="https://www.linkedin.com/in/vansh-goel-743329307"
+                href="https://www.linkedin.com/in/vanshgoel-dev"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -35,7 +35,7 @@ function Footer({ onGetStarted, onCloseForm }) {
             <li>
               <a href="mailto:vansh27319@gmail.com">Email</a>
             </li>
-            <li><a href="https://www.github.com/van456-dot" target="_blank" rel="noreferrer">Github</a></li>
+            <li><a href="https://www.github.com/vanshgoel-dev" target="_blank" rel="noreferrer">Github</a></li>
           </ul>
         </div>
 
